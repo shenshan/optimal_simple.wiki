@@ -1,1 +1,1 @@
-These are codes and data for Shen and Ma 2016.* 1. **__**
+These are codes and data for Shen and Ma 2016.
